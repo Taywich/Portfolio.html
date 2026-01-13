@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <title>Student</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Tailwind -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;800&family=Space+Grotesk:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: 'Space Grotesk', sans-serif;
+      background:#0a0a0a;
+      color:#fff;
+    }
+    .font-cyber { font-family: 'Orbitron', sans-serif; }
+
+    /* glitch */
+    @keyframes glitch {
+      0% { text-shadow:2px 2px #00ffff,-2px -2px #ff00ff; }
+      50% { text-shadow:-2px 2px #00ffff,2px -2px #ff00ff; }
+      100% { text-shadow:2px 2px #00ffff,-2px -2px #ff00ff; }
+    }
+    .glitch { animation: glitch .6s infinite; }
+
+    .border-neon {
+      border:2px solid transparent;
+      background:
+        linear-gradient(#0a0a0a,#0a0a0a) padding-box,
+        linear-gradient(45deg,#00ffff,#ff00ff) border-box;
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- ================= HERO ================= -->
+<section class="min-h-screen flex items-center justify-center px-6">
+  <div class="max-w-5xl w-full grid md:grid-cols-2 gap-10 items-center">
+
+    <div class="text-center md:text-left">
+      <span class="font-cyber text-cyan-400">Student</span>
+      <h1 class="text-5xl md:text-7xl font-cyber font-bold my-4 glitch">
+        Taywich Sritreeranet
+      </h1>
+      <h2 id="hero-role" class="text-2xl font-cyber text-pink-400 mb-4">
+        Undergradute student
+      </h2>
+      <p class="text-gray-400 mb-8">
+       </p> <div class="flex gap-4 justify-center md:justify-start"> <a href="#about" class="px-6 py-3 bg-cyan-400 text-black font-cyber"> ABOUT ME </a> <a href="#contact" class="px-6 py-3 border font-cyber"> CONTACT </a> </div> </div> <!-- IMAGE --> <div class="flex justify-center md:justify-end"> <div class="relative"> <img src="https://cdn.discordapp.com/attachments/1387090982649987132/1451882994921898058/auto.jpg?ex=69676ee8&is=69661d68&hm=bab824c8840dbbac0100304037ccdd084a6200b6abb8a80a4bfccdc34b36a7ec" alt="Profile" class="w-64 h-64 md:w-80 md:h-80 object-cover rounded-full border-neon" /> <span class="absolute inset-0 rounded-full animate-pulse bg-gradient-to-r from-cyan-400 to-pink-500 opacity-20 blur-xl"> </span> </div> </div> </div> </section> 
+      
+
+  </div>
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section id="about" class="py-20 px-6">
+  <div class="max-w-4xl mx-auto text-center">
+    <h2 class="text-4xl font-cyber mb-12 text-cyan-400 glitch">
+      ABOUT ME
+    </h2>
+
+    <div class="border-neon rounded-2xl p-8 bg-[#0f0f0f] shadow-lg">
+      <p class="text-gray-300 leading-relaxed text-lg">
+        👋 Hi! I’m <span class="text-cyan-400 font-semibold">Taywich</span>,  
+        an Information Technology student at  
+        <span class="text-pink-400">King Mongkut’s University of Technology North Bangkok (KMUTNB)</span>.
+      </p>
+
+      
+        </span>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ================= Education ================= -->
+<section id="education" class="py-20 px-6 bg-[#111]">
+  <div class="max-w-4xl mx-auto">
+    <h2 class="text-4xl font-cyber mb-14 text-center text-pink-400 glitch">
+      EDUCATION
+    </h2>
+
+    <div class="relative border-l-2 border-cyan-400 pl-10 space-y-12">
+
+      <!-- School -->
+      <div class="relative">
+        <span class="absolute -left-[11px] top-1 w-5 h-5 bg-cyan-400 rounded-full shadow-lg"></span>
+        <div class="border-neon rounded-xl p-6 bg-[#0a0a0a]">
+          <h3 class="font-cyber text-xl text-cyan-400">
+            Benchamaracharungsarit School
+          </h3>
+          <p class="text-gray-400 mt-2">
+            2562 – 2567
+          </p>
+          <p class="text-gray-300 mt-3 text-sm">
+            Science–Math Program with strong foundations in mathematics and technology.
+          </p>
+        </div>
+      </div>
+
+      <!-- University -->
+      <div class="relative">
+        <span class="absolute -left-[11px] top-1 w-5 h-5 bg-pink-400 rounded-full shadow-lg"></span>
+        <div class="border-neon rounded-xl p-6 bg-[#0a0a0a]">
+          <h3 class="font-cyber text-xl text-pink-400">
+            King Mongkut’s University of Technology North Bangkok
+          </h3>
+          <p class="text-gray-400 mt-2">
+            Undergraduate Student (Now)
+          </p>
+          <p class="text-gray-300 mt-3 text-sm">
+            Major: Information Technology (I-BIT)  
+            Focused on programming, web development, and system design.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ================= PROJECTS ================= -->
+<section id="projects" class="py-20 px-6 bg-[#111]">
+  <div class="max-w-6xl mx-auto text-center">
+    <h2 class="text-4xl font-cyber mb-12">PROJECTS</h2>
+
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="border-neon p-6 rounded-lg hover:-translate-y-2 transition">
+        <h3 class="font-cyber text-cyan-400 mb-2">Dino game</h3>
+        <p class="text-gray-400 text-sm">
+          A simple Dino game built with Python and Pygame. Jump over obstacles and score points!
+        </p>
+      </div>
+
+      <div class="border-neon p-6 rounded-lg hover:-translate-y-2 transition">
+        <h3 class="font-cyber text-pink-400 mb-2">Portfolio Website</h3>
+        <p class="text-gray-400 text-sm">
+          A personal portfolio website showcasing my projects and skills as a Python developer.
+        </p>
+      </div>
+
+      
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="py-24 px-6 bg-[#0b0b0b] relative overflow-hidden">
+  <!-- glow background -->
+  <div class="absolute inset-0 bg-gradient-to-br from-cyan-500/10 via-transparent to-pink-500/10 blur-3xl"></div>
+
+  <div class="relative max-w-4xl mx-auto text-center">
+    <h2 class="text-4xl md:text-5xl font-cyber mb-14 text-cyan-400 glitch">
+      CONTACT
+    </h2>
+
+    <div class="grid md:grid-cols-2 gap-8">
+      
+      <!-- Email -->
+      <div class="border-neon rounded-2xl p-8 bg-[#0f0f0f] hover:-translate-y-2 transition duration-300">
+        <p class="font-cyber text-cyan-400 text-lg mb-3">
+          EMAIL
+        </p>
+        <a
+          href="mailto:s6807012660289@email.kmutnb.ac.th"
+          class="text-gray-300 hover:text-cyan-400 break-all"
+        >
+          s6807012660289@email.kmutnb.ac.th
+        </a>
+      </div>
+
+      <!-- Phone -->
+      <div class="border-neon rounded-2xl p-8 bg-[#0f0f0f] hover:-translate-y-2 transition duration-300">
+        <p class="font-cyber text-pink-400 text-lg mb-3">
+          PHONE
+        </p>
+        <a
+          href="tel:0946786101"
+          class="text-gray-300 hover:text-pink-400"
+        >
+          094-678-6101
+        </a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+
+
+</body>
+</html>
